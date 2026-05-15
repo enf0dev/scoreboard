@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+    font-family: Arial, sans-serif;
+}
+
+/* SCOREBOARD MAIN */
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    position: relative;
+}
+
+/* TEAM BOX */
+.team {
+    text-align: center;
+    color: white;
+}
+
+/* TITLE */
+.team h2 {
+    margin-bottom: 10px;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/* SCORE DISPLAY */
+.score {
+    font-size: 80px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: red;
+    background: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    min-width: 120px;
+    text-align: center;
+
+    text-shadow:
+        0 0 5px #ff0000,
+        0 0 10px #ff0000;
+}
+
+/* BUTTONS ROW */
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.buttons button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    transition: 0.2s;
+    width: 60px;
+}
+
+.buttons button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* VS */
+.divider {
+    font-size: 30px;
+    font-weight: bold;
+    color: #9ca3af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* RESET SUB VS */
+.reset-area {
+    position: absolute;
+    bottom: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* RESET BUTTON */
+.button-reset {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 120px;
+    transition: 0.2s;
+}
+
+.button-reset:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
